@@ -15,8 +15,8 @@ jobs:
 
       - name: Switch to Xcode 26.6
         run: |
-          ls /Applications | grep Xcode
-          sudo xcode-select -switch /Applications/Xcode-26.6.app/Contents/Developer
+          sudo xcode-select -switch /Applications/Xcode_26.6.app/Contents/Developer
+          xcode-select --print-path
 
       - name: Install dependencies
         run: |
