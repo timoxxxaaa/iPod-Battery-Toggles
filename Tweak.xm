@@ -24,5 +24,5 @@
 %end
 
 %ctor {
-    %init;
+    %init(MGGetBoolAnswer = MSFindSymbol(NULL, "_MGGetBoolAnswer"));
 }
