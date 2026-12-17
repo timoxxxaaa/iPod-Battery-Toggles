@@ -23,7 +23,7 @@ jobs:
           export THEOS=~/theos
           git clone --recursive https://github.com/theos/theos.git $THEOS
           curl -LO https://github.com/theos/sdks/archive/master.zip
-          unzip -q master.zip
+          ditto -x -k master.zip sdks-master
           mv sdks-master/iPhoneOS9.3.sdk $THEOS/sdks/
           rm -rf master.zip sdks-master
 
