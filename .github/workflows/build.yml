@@ -22,9 +22,15 @@ jobs:
         run: |
           export THEOS=~/theos
           git clone --recursive https://github.com/theos/theos.git $THEOS
+          mkdir -p $THEOS/sdks
           curl -LO https://github.com/theos/sdks/archive/master.zip
-          ditto -x -k master.zip sdks-master
-          mv sdks-master/iPhoneOS9.3.sdk $THEOS/sdks/
+          ditto -x -k master.zip .
+          SDK_PATH=$(find sdks-master -maxdepth 2 -name "iPhoneOS9.3.sdk" -type d | head -1)
+          if [ -z "$SDK_PATH" ]; then
+            echo "iPhoneOS9.3.sdk not found in archive"
+            exit 1
+          fi
+          mv "$SDK_PATH" $THEOS/sdks/
           rm -rf master.zip sdks-master
 
       - name: Build .deb package
