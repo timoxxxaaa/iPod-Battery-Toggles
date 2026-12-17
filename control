@@ -1,0 +1,10 @@
+Package: com.timokha.ipodbatterytoggles
+Name: iPodBatteryToggles
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Enables native Low Power Mode and Battery Percentage toggles in Settings -> Battery on iPod touch 5 (iOS 9).
+Maintainer: Timokha
+Author: Timokha
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 9.0)
+Installed-Size: 100
