@@ -13,6 +13,11 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Switch to Xcode 26.6
+        run: |
+          ls /Applications | grep Xcode
+          sudo xcode-select -switch /Applications/Xcode-26.6.app/Contents/Developer
+
       - name: Install dependencies
         run: |
           brew install ldid xz make
