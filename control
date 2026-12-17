@@ -7,4 +7,3 @@ Maintainer: Timokha
 Author: Timokha
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 9.0)
-Installed-Size: 100
