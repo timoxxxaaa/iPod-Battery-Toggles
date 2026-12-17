@@ -7,5 +7,6 @@ TWEAK_NAME = iPodBatteryToggles
 
 iPodBatteryToggles_FILES = Tweak.xm
 iPodBatteryToggles_CFLAGS = -fobjc-arc
+iPodBatteryToggles_USE_MODULES = 0
 
 include $(THEOS_MAKE_PATH)/tweak.mk
